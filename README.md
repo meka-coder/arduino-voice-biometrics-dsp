@@ -22,12 +22,12 @@ An embedded audio signal processing and speaker verification system built with *
 
 ---
 
-## Hardware & Serial Configuration
+## Hardware & Arduino Firmware (`audio_sampler.ino`)
 
-* **Microcontroller:** Arduino UNO (or compatible) reading an analog microphone module.
-* **Serial Port:** `COM3` (configurable in scripts).
-* **Baud Rate:** `115200 bps`.
-* **Sampling Frequency ($F_s$):** `2000 Hz` for voice biometrics / `500 Hz` for real-time visualization.
+* **Microcontroller:** Arduino UNO (or compatible).
+* **Microphone Connection:** Analog output connected to pin **`A0`**.
+* **Serial Baud Rate:** `115200 bps` (on `COM3`).
+* **Sampling Rate:** Configured via `delayMicroseconds(500)` to achieve ~`2000 Hz` sampling frequency ($F_s$) for accurate vocal feature capture.
 
 ---
 
